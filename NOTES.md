@@ -30,7 +30,7 @@ The earlier conversation also included requests to organize screenshots from Des
 ### Research-paper view
 
 - Keep the portfolio's real content; the paper presentation is not a claim that the site is a scholarly study and must not gain invented research details or citations.
-- The paper view shows the facts once, in its APA-inspired Table 1. The default and notebook views retain the facts list. Current figures: 6 selected projects; 2 research labs; 5 languages (Georgian, English, French, Russian, Spanish); 3 countries (Georgia, US, UK).
+- The paper view shows the facts once, in its APA-inspired Table 1. The default and notebook views retain the facts list. Current figures: 10 selected projects; 2 research labs; 5 languages (Georgian, English, French, Russian, Spanish); 3 countries (Georgia, US, UK).
 - The paper scene uses a darker walnut base (`#4b3020`) with restrained CSS grain, a stapled paper stack, and a diagonally placed pencil. The pencil is hidden on narrower screens to avoid crowding.
 - Page turns remain available through page-edge drag/click, horizontal trackpad gestures, and arrow keys. The turn was shortened to 900ms, with current/next pages prepared for transform compositing and unnecessary page scrolling removed. Browser frame-rate/screenshot verification was unavailable; check the real interaction in a browser.
 
@@ -59,3 +59,10 @@ The earlier conversation also included requests to organize screenshots from Des
 - Added Pirveli as an independent Georgian–English web app, linked to its public GitHub repository.
 - Removed a project listing whose materials prohibit external sharing; do not re-add it without permission.
 - Updated the selected-project count to six across the shared portfolio, research-paper, and notebook views.
+
+## December 16, 2026 — Leadership case study
+
+- Added the MSIN0077 group case as a simulated scenario, explicitly distinguishing evidence from causal inference and avoiding claims about the fictional incident as real.
+- Added text-only summaries for the accessibility challenge concept and the People Analytics group analysis; did not add the internal brief or raw course dataset.
+- Added the French interactive-fiction project as a text-only portfolio entry; did not publish its source files.
+- Updated the selected-project count to ten across the shared views.
